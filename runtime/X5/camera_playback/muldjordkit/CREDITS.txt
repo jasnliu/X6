@@ -1,0 +1,11 @@
+Drum samples provided by DrumGizmo.org.
+MuldjordKit, recorded by Lars Muldjord; FreePats version 2020-10-18
+assembled by roberto@zenvoid.org for FreePats.
+https://freepats.zenvoid.org/Percussion/acoustic-drum-kit.html#MuldjordKit
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+49.wav (C#4 bass) and 51.wav (D#4 snare) are stereo one-shot renders of
+preset 0 from FL3's MuldjordKit 20201018.sf2 using FL3's SoundFont player
+at 48 kHz, MIDI velocity 96 and its 40 ms trigger. Converted to 16-bit PCM
+with trailing digital silence removed. No other SoundFont keys are included.

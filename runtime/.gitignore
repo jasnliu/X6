@@ -1,0 +1,12 @@
+# Generated X6 runtime files are local to each installation.
+.venv*/
+__pycache__/
+.pytest_cache/
+build/
+install/
+log/
+planner_runs/
+playback_results/
+*.py[cod]
+*.log
+.env

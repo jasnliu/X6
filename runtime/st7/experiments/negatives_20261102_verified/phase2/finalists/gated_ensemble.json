@@ -1,0 +1,36 @@
+{
+  "name": "gated_ensemble",
+  "base_bundle": "finalists/cnn_ensemble.json",
+  "base_bundle_sha256": "2f5fd0e5ca396b3380bc127a3deadf59634d27e3478b7db6cf1a8bf0bc649375",
+  "legacy_hat": false,
+  "source_model_sha256": {},
+  "gate": "adaptive spectral novelty/flatness for ride-hat-snare; physical bass attack-decay",
+  "min_z": [
+    5.0,
+    3.0,
+    5.0,
+    6.0
+  ],
+  "max_flatness": [
+    0.85,
+    0.85,
+    0.85,
+    0.95
+  ],
+  "attack_db": [
+    3.0,
+    3.0,
+    3.0,
+    6.0
+  ],
+  "decay_db": [
+    1.0,
+    1.0,
+    2.0,
+    3.0
+  ],
+  "hardware_used": false,
+  "disclosure": "Negative-trained CNNs and all three specialist heads retained. Retrained hi-hat at the original 0.9 operating point has weak independent CNN corroboration selected on VAL. Frozen encoder and acoustic gates unchanged. Historical tests are development evidence; independent MP3 held out until final freeze.",
+  "generation": "negative_retraining_20261102_verified",
+  "training_manifest_sha256": "35e3969fac534aefbb03315dda55627c5656fbc2da569116ca4dd0d782083234"
+}

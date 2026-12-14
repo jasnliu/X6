@@ -1,0 +1,31 @@
+{
+  "timestamp_utc": "2026-11-03T05:32:10.027593+00:00",
+  "bundles": {
+    "conservative_consensus": "7d8d1409edfae9cca32bdf7999d1a31c1f8536e5e3e7a2394ca13e4387790377",
+    "gated_ensemble_hatv4": "fdcf695a0cb5f9f91305737710434ec32a9f8bbabaaa27e5698ba09e4176163f",
+    "gated_single_hatv4": "9487831c74fb22d1ff7586c3a5ba09a1e9c2bd9ec276f9af389e70be3df01957",
+    "gated_ensemble": "58cdef281ffcd72820b03fa4f796d4a33e3364ac6b30474d784d75dd82765747"
+  },
+  "training_manifest_sha256": "35e3969fac534aefbb03315dda55627c5656fbc2da569116ca4dd0d782083234",
+  "checkpoints": {
+    "experiments/negatives_20261102_verified/candidates/cnn64_negative_s10/best.pt": "6de873b3ea1953a88c80ca081920e77cd459f29d0e2b287b0f9477217fe63a45",
+    "experiments/negatives_20261102_verified/candidates/cnn96_negative_s12/best.pt": "eaab0a9f2a5677b6b51f7fb4c32b00b5ea0238d2e2cddeaf582cad5e4d4503bb",
+    "models/hihat_neg_20261102_verified/best.pt": "12fb2d1942bdb1cfcd732afa4c9fda70ea446d1df4783f32c8bde4ff8114b3cd",
+    "models/snare_neg_20261102/best.pt": "45e1581c84850ad1098b258875aa1dda991931e6ae03ddd19a09bbb6b9a7fb99",
+    "models/bass_neg_20261102/best.pt": "b7d0d4352948b48ab368470f2fcedb85f9cfbdccb29ffff8424fdd06ddff7e45"
+  },
+  "runtime_sources": {
+    "common.py": "9b18980f75d0c083a9a78caf800dfcf5f5e58a1080a44fbe6d380c1b013293aa",
+    "networks.py": "1f8cd2ed64444f1a96ab52608c84483d3413008ed89f9419a5f690ff7211ec05",
+    "features.py": "e045c235b102142dcf37c2edd28e3dc2dd57d051664dab12f248d4f9223b5035",
+    "features_hybrid.py": "77bb57f703c46cf96993f9879a356d8a9f15987b04f2bd0f0b0d197d5cc4321c",
+    "runtime.py": "1f921924dd0b35a022f66282d921be67fb0d4a0b4c6472106d96dd9648543e47",
+    "guarded_runtime.py": "d2e6ea8150272dad5b98d6fa5d7b70357809a8773297fb15116729193569e27d",
+    "conservative_runtime.py": "59ad4c9079529d55ba093ba0c354e6cb767b1bd574b4a83288c94035e5c45525",
+    "final_gate.py": "e1fe610302c51a8b18edda03e3db4203c74b9f262649db5cc31c70970fc9fbae",
+    "adaptive_gate.py": "52efdd84fc6a304b4e7e0be04dcb9bd569fb3d42478022694c5fed148445fd48",
+    "transient_gate.py": "da12df178d9d3202fd31c142c258633d7ec03294320a8cb85343a7781c1fe52a"
+  },
+  "independent_mp3_used_for_training_or_selection": false,
+  "hardware_used": false
+}

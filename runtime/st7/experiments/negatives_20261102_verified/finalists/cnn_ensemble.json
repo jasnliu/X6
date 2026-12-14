@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "name": "cnn_ensemble",
+  "members": [
+    "candidates/cnn64_negative_s10/best.pt",
+    "candidates/cnn96_negative_s12/best.pt"
+  ],
+  "combine": "mean",
+  "thresholds": [
+    0.9250000000000004,
+    0.97,
+    0.98,
+    0.98
+  ],
+  "member_sha256": {
+    "candidates/cnn64_negative_s10/best.pt": "6de873b3ea1953a88c80ca081920e77cd459f29d0e2b287b0f9477217fe63a45",
+    "candidates/cnn96_negative_s12/best.pt": "eaab0a9f2a5677b6b51f7fb4c32b00b5ea0238d2e2cddeaf582cad5e4d4503bb"
+  },
+  "registry": [
+    {
+      "label": "cymbal_hit",
+      "instrument": "ride",
+      "role": "onset"
+    },
+    {
+      "label": "hihat_close",
+      "instrument": "hihat",
+      "role": "onset"
+    },
+    {
+      "label": "snare_hit",
+      "instrument": "snare",
+      "role": "onset"
+    },
+    {
+      "label": "bass_hit",
+      "instrument": "bass",
+      "role": "onset"
+    },
+    {
+      "label": "hihat_partial",
+      "instrument": "hihat",
+      "role": "auxiliary_weak_activity"
+    }
+  ],
+  "threshold_policy": "Zero exhaustive VAL false positives, maximize recall, clean/-12/+6 dB views; no independent MP3 access",
+  "output_scores_are_calibrated_probabilities": false,
+  "hardware_used": false
+}
